@@ -5467,5 +5467,83 @@
     2.2
    ]
   }
+ },
+ "trades": {
+  "checked": "2026-12-21",
+  "note": "National guide prices for one job, not live quotes. London and big cities often cost more.",
+  "jobs": [
+   {
+    "k": "gas",
+    "name": "Gas safety check",
+    "low": 60,
+    "high": 90,
+    "plusVat": true,
+    "covers": "One boiler and one other gas appliance. Many engineers add £10 to £15 for each extra appliance.",
+    "source": [
+     "Checkatrade, October 2026",
+     "https://www.checkatrade.com/blog/cost-guides/gas-safety-certificate-cost"
+    ]
+   },
+   {
+    "k": "eicr",
+    "name": "Electrical report (EICR)",
+    "low": 100,
+    "high": 250,
+    "plusVat": true,
+    "covers": "The inspection and report. Any repairs it asks for cost extra.",
+    "source": [
+     "Checkatrade, October 2026",
+     "https://www.checkatrade.com/blog/cost-guides/electrical-safety-check-cost/"
+    ],
+    "sizes": [
+     {
+      "beds": 2,
+      "label": "1 to 2 bedrooms",
+      "low": 120,
+      "high": 200
+     },
+     {
+      "beds": 3,
+      "label": "3 bedrooms",
+      "low": 200,
+      "high": 250
+     },
+     {
+      "beds": 99,
+      "label": "4 or more bedrooms",
+      "low": 250,
+      "high": 350
+     }
+    ],
+    "sizeSource": [
+     "MyBuilder, October 2026",
+     "https://www.mybuilder.com/electrical/price-guides/eicr-certificate-cost"
+    ]
+   },
+   {
+    "k": "epc",
+    "name": "Energy certificate (EPC)",
+    "low": 65,
+    "high": 120,
+    "plusVat": false,
+    "covers": "Flats and smaller homes are usually at the lower end.",
+    "source": [
+     "Checkatrade, May 2026",
+     "https://www.checkatrade.com/blog/cost-guides/epc-cost/"
+    ]
+   },
+   {
+    "k": "boiler",
+    "name": "Boiler service",
+    "low": 70,
+    "high": 110,
+    "plusVat": false,
+    "covers": "A one-off service of a gas boiler. Which? says the average is about £79.",
+    "source": [
+     "Which?, October 2026",
+     "https://www.which.co.uk/reviews/boilers/article/boiler-maintenance/getting-the-best-boiler-service-a9h945b2brSV"
+    ]
+   }
+  ]
  }
 }
