@@ -7,7 +7,7 @@ tariffs, energy price cap dates, haggling tips, subscription prices, money-savin
 for the landlord rent review guide).
 
 It also holds typical prices for landlord jobs (`trades`: gas safety check, electrical report, EPC and boiler service),
-each with its source and date.
+by area where someone publishes them, each with its source and date.
 
 - It contains **no personal data**. Every phone gets the same file, and the matching against a person's bills
   happens on their phone.

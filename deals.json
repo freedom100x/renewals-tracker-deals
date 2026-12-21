@@ -5470,18 +5470,48 @@
  },
  "trades": {
   "checked": "2026-12-21",
-  "note": "National guide prices for one job, not live quotes. London and big cities often cost more.",
+  "note": "These are advertised prices, not live quotes. Nobody publishes these prices council by council, so the app uses the closest area that has them.",
   "jobs": [
    {
     "k": "gas",
     "name": "Gas safety check",
-    "low": 60,
-    "high": 90,
-    "plusVat": true,
-    "covers": "One boiler and one other gas appliance. Many engineers add £10 to £15 for each extra appliance.",
+    "low": 70,
+    "high": 110,
+    "vat": "inc",
+    "both": [
+     100,
+     165
+    ],
+    "covers": "A boiler, or a boiler and hob. Each extra gas appliance usually adds £10 to £45.",
     "source": [
-     "Checkatrade, October 2026",
-     "https://www.checkatrade.com/blog/cost-guides/gas-safety-certificate-cost"
+     "Less survey of UK firms' prices, November 2026",
+     "https://less.co.uk/home-improvements/boilers/gas-safety-certificate-cost"
+    ],
+    "local": [
+     {
+      "regions": [
+       "London"
+      ],
+      "name": "London",
+      "low": 90,
+      "high": 120,
+      "firms": 9
+     },
+     {
+      "regions": [
+       "South East",
+       "South West",
+       "East of England",
+       "East Midlands",
+       "West Midlands",
+       "North West",
+       "North East",
+       "Yorkshire and The Humber"
+      ],
+      "name": "outside London",
+      "low": 70,
+      "high": 100
+     }
     ]
    },
    {
@@ -5489,7 +5519,7 @@
     "name": "Electrical report (EICR)",
     "low": 100,
     "high": 250,
-    "plusVat": true,
+    "vat": "plus",
     "covers": "The inspection and report. Any repairs it asks for cost extra.",
     "source": [
      "Checkatrade, October 2026",
@@ -5497,27 +5527,120 @@
     ],
     "sizes": [
      {
+      "beds": 1,
+      "label": "1 bedroom",
+      "low": 109,
+      "high": 180
+     },
+     {
       "beds": 2,
-      "label": "1 to 2 bedrooms",
-      "low": 120,
-      "high": 200
+      "label": "2 bedrooms",
+      "low": 119,
+      "high": 203
      },
      {
       "beds": 3,
       "label": "3 bedrooms",
-      "low": 200,
-      "high": 250
+      "low": 140,
+      "high": 228
+     },
+     {
+      "beds": 4,
+      "label": "4 bedrooms",
+      "low": 145,
+      "high": 283
      },
      {
       "beds": 99,
-      "label": "4 or more bedrooms",
-      "low": 250,
-      "high": 350
+      "label": "5 or more bedrooms",
+      "low": 160,
+      "high": 300
      }
     ],
     "sizeSource": [
-     "MyBuilder, October 2026",
-     "https://www.mybuilder.com/electrical/price-guides/eicr-certificate-cost"
+     "Less survey of UK firms' prices, October 2026",
+     "https://less.co.uk/blog/research/eicr-prices-2026"
+    ],
+    "sizeVat": "inc",
+    "localBeds": 3,
+    "localUk": 200,
+    "localSource": [
+     "Less survey of UK firms' prices, October 2026",
+     "https://less.co.uk/blog/research/eicr-prices-2026"
+    ],
+    "localVat": "inc",
+    "local": [
+     {
+      "regions": [
+       "South East"
+      ],
+      "name": "South East",
+      "low": 178,
+      "high": 258,
+      "firms": 5,
+      "mid": 228
+     },
+     {
+      "regions": [
+       "South West"
+      ],
+      "name": "South West",
+      "low": 185,
+      "high": 300,
+      "firms": 9,
+      "mid": 220
+     },
+     {
+      "regions": [
+       "London"
+      ],
+      "name": "London",
+      "low": 167,
+      "high": 256,
+      "firms": 8,
+      "mid": 218
+     },
+     {
+      "regions": [
+       "East of England"
+      ],
+      "name": "East of England",
+      "low": 156,
+      "high": 229,
+      "firms": 3,
+      "mid": 216
+     },
+     {
+      "regions": [
+       "East Midlands",
+       "West Midlands"
+      ],
+      "name": "Midlands",
+      "low": 145,
+      "high": 335,
+      "firms": 9,
+      "mid": 180
+     },
+     {
+      "regions": [
+       "Yorkshire and The Humber"
+      ],
+      "name": "Yorkshire",
+      "low": 174,
+      "high": 247,
+      "firms": 6,
+      "mid": 180
+     },
+     {
+      "regions": [
+       "North West"
+      ],
+      "name": "North West",
+      "low": 139,
+      "high": 199,
+      "firms": 10,
+      "mid": 170
+     }
     ]
    },
    {
@@ -5525,8 +5648,8 @@
     "name": "Energy certificate (EPC)",
     "low": 65,
     "high": 120,
-    "plusVat": false,
-    "covers": "Flats and smaller homes are usually at the lower end.",
+    "vat": "",
+    "covers": "Flats and smaller homes are usually at the lower end, and London and larger cities often cost more.",
     "source": [
      "Checkatrade, May 2026",
      "https://www.checkatrade.com/blog/cost-guides/epc-cost/"
@@ -5535,13 +5658,100 @@
    {
     "k": "boiler",
     "name": "Boiler service",
-    "low": 70,
+    "low": 80,
     "high": 110,
-    "plusVat": false,
-    "covers": "A one-off service of a gas boiler. Which? says the average is about £79.",
+    "vat": "inc",
+    "both": [
+     100,
+     165
+    ],
+    "covers": "A standard gas boiler service.",
     "source": [
-     "Which?, October 2026",
-     "https://www.which.co.uk/reviews/boilers/article/boiler-maintenance/getting-the-best-boiler-service-a9h945b2brSV"
+     "Less survey of UK firms' prices, October 2026",
+     "https://less.co.uk/blog/research/boiler-service-prices-2026"
+    ],
+    "local": [
+     {
+      "regions": [
+       "South East"
+      ],
+      "name": "South East",
+      "low": 90,
+      "high": 116,
+      "firms": 14,
+      "mid": 105
+     },
+     {
+      "regions": [
+       "London"
+      ],
+      "name": "London",
+      "low": 90,
+      "high": 120,
+      "firms": 12,
+      "mid": 102
+     },
+     {
+      "regions": [
+       "East of England"
+      ],
+      "name": "East of England",
+      "low": 90,
+      "high": 114,
+      "firms": 13,
+      "mid": 100
+     },
+     {
+      "regions": [
+       "North West"
+      ],
+      "name": "North West",
+      "low": 70,
+      "high": 106,
+      "firms": 9,
+      "mid": 95
+     },
+     {
+      "regions": [
+       "East Midlands",
+       "West Midlands"
+      ],
+      "name": "Midlands",
+      "low": 70,
+      "high": 107,
+      "firms": 12,
+      "mid": 90
+     },
+     {
+      "regions": [
+       "South West"
+      ],
+      "name": "South West",
+      "low": 72,
+      "high": 99,
+      "firms": 12,
+      "mid": 90
+     },
+     {
+      "regions": [
+       "Yorkshire and The Humber"
+      ],
+      "name": "Yorkshire",
+      "low": 80,
+      "high": 105,
+      "firms": 17,
+      "mid": 90
+     },
+     {
+      "regions": [
+       "North East"
+      ],
+      "name": "North East",
+      "low": 73,
+      "high": 97,
+      "firms": 4,
+      "mid": 84.5
+     }
     ]
    }
   ]
