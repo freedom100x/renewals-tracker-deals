@@ -6,6 +6,9 @@ tariffs, energy price cap dates, haggling tips, subscription prices, money-savin
 (`rents`, from the ONS Price Index of Private Rents, updated monthly around the middle of the month; the app uses them
 for the landlord rent review guide).
 
+It also holds typical prices for landlord jobs (`trades`: gas safety check, electrical report, EPC and boiler service),
+by area where someone publishes them, each checked against several sources with links and dates.
+
 - It contains **no personal data**. Every phone gets the same file, and the matching against a person's bills
   happens on their phone.
 - There are **no referral or affiliate links**. Links go to the provider's own website or to the regulator
