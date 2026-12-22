@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "about": "Public UK market information for the app: cheapest deals for new customers, April price rises, social tariffs, the energy price cap, haggling tips and subscription prices. Checked by hand from providers' own pages, Ofcom, Ofgem and comparison pages. No referral or affiliate links: every link goes to the provider's own website or the regulator. Prices change often, so people should check on the provider's site before switching.",
  "broadband": [
   {
@@ -10,7 +10,7 @@
    "perMonth": 19,
    "months": 24,
    "setup": 0,
-   "rise": "£23 a month from April 2027, then £27",
+   "rise": "\u00a323 a month from April 2027, then \u00a327",
    "someAreas": true,
    "url": "https://www.hyperoptic.com/"
   },
@@ -21,7 +21,7 @@
    "perMonth": 19,
    "months": 24,
    "setup": 0,
-   "rise": "£22 a month from April 2027, then £25",
+   "rise": "\u00a322 a month from April 2027, then \u00a325",
    "someAreas": true,
    "url": "https://communityfibre.co.uk/"
   },
@@ -32,7 +32,7 @@
    "perMonth": 20,
    "months": 24,
    "setup": 0,
-   "rise": "£24 a month from April 2027, then £28",
+   "rise": "\u00a324 a month from April 2027, then \u00a328",
    "someAreas": true,
    "url": "https://www.hyperoptic.com/"
   },
@@ -43,7 +43,7 @@
    "perMonth": 21,
    "months": 24,
    "setup": 0,
-   "rise": "£24 a month from April 2027, then £27",
+   "rise": "\u00a324 a month from April 2027, then \u00a327",
    "someAreas": true,
    "url": "https://communityfibre.co.uk/"
   },
@@ -54,7 +54,7 @@
    "perMonth": 21.99,
    "months": 24,
    "setup": 0,
-   "rise": "£34.49 a month after 24 months",
+   "rise": "\u00a334.49 a month after 24 months",
    "someAreas": true,
    "url": "https://www.virginmedia.com/broadband"
   },
@@ -65,7 +65,7 @@
    "perMonth": 21.99,
    "months": 24,
    "setup": 9.99,
-   "rise": "£25.99 a month from 31 March 2027, then £29.99",
+   "rise": "\u00a325.99 a month from 31 March 2027, then \u00a329.99",
    "someAreas": false,
    "url": "https://www.plus.net/broadband/"
   },
@@ -87,7 +87,7 @@
    "perMonth": 24,
    "months": 24,
    "setup": 0,
-   "rise": "£27.50 a month from 1 April 2027, then £31",
+   "rise": "\u00a327.50 a month from 1 April 2027, then \u00a331",
    "someAreas": false,
    "url": "https://www.vodafone.co.uk/broadband"
   },
@@ -98,7 +98,7 @@
    "perMonth": 25,
    "months": 24,
    "setup": 0,
-   "rise": "£29 a month from 1 April 2027, then £33",
+   "rise": "\u00a329 a month from 1 April 2027, then \u00a333",
    "someAreas": false,
    "url": "https://www.talktalk.co.uk/"
   },
@@ -109,7 +109,7 @@
    "perMonth": 25.99,
    "months": 24,
    "setup": 9.99,
-   "rise": "£29.99 a month from 31 March 2027, then £33.99",
+   "rise": "\u00a329.99 a month from 31 March 2027, then \u00a333.99",
    "someAreas": false,
    "url": "https://www.plus.net/broadband/"
   },
@@ -182,7 +182,7 @@
    "gb": 9999,
    "perMonth": 12.42,
    "months": 12,
-   "rise": "£14.72 a month from April 2027",
+   "rise": "\u00a314.72 a month from April 2027",
    "network": "Three",
    "url": "https://www.three.co.uk/"
   },
@@ -236,7 +236,7 @@
     "name": "18 month fixed",
     "perYear": 1851,
     "months": 18,
-    "exit": "£75 per fuel",
+    "exit": "\u00a375 per fuel",
     "region": "London",
     "url": "https://octopus.energy/"
    },
@@ -245,7 +245,7 @@
     "name": "Simply Fixed 2 Year",
     "perYear": 1894,
     "months": 24,
-    "exit": "£100 per fuel",
+    "exit": "\u00a3100 per fuel",
     "region": "London",
     "url": "https://www.edfenergy.com/"
    }
@@ -284,7 +284,7 @@
    "kind": "broadband",
    "amount": 4,
    "date": "2027-03-31",
-   "note": "£3 if you joined or re-contracted between 10 April 2024 and 30 July 2025"
+   "note": "\u00a33 if you joined or re-contracted between 10 April 2024 and 30 July 2025"
   },
   {
    "names": [
@@ -294,7 +294,7 @@
    "kind": "broadband",
    "amount": 4,
    "date": "2027-03-31",
-   "note": "£3 if you joined before 6 August 2025"
+   "note": "\u00a33 if you joined before 6 August 2025"
   },
   {
    "names": [
@@ -303,7 +303,7 @@
    "kind": "broadband",
    "amount": 4,
    "date": "2027-03-31",
-   "note": "£3 if you joined between 11 July 2024 and 4 August 2025"
+   "note": "\u00a33 if you joined between 11 July 2024 and 4 August 2025"
   },
   {
    "names": [
@@ -313,7 +313,7 @@
    "kind": "broadband",
    "amount": 4,
    "date": "2027-04-01",
-   "note": "£3 if you joined between 12 August 2024 and 15 November 2025"
+   "note": "\u00a33 if you joined between 12 August 2024 and 15 November 2025"
   },
   {
    "names": [
@@ -323,7 +323,7 @@
    "kind": "broadband",
    "amount": 4,
    "date": "2027-04-01",
-   "note": "£3.50 if you joined or renewed between 9 January and 2 October 2025. Essential broadband plans are left out"
+   "note": "\u00a33.50 if you joined or renewed between 9 January and 2 October 2025. Essential broadband plans are left out"
   },
   {
    "names": [
@@ -332,7 +332,7 @@
    "kind": "broadband",
    "amount": 3.5,
    "date": "2027-04-01",
-   "note": "£3 if you joined between 2 July 2024 and 11 November 2025"
+   "note": "\u00a33 if you joined between 2 July 2024 and 11 November 2025"
   },
   {
    "names": [
@@ -359,7 +359,7 @@
    "kind": "broadband",
    "amount": 3.5,
    "date": "2027-04-01",
-   "note": "£2 for some older 5G home broadband contracts"
+   "note": "\u00a32 for some older 5G home broadband contracts"
   },
   {
    "names": [
@@ -387,7 +387,7 @@
    "kind": "mobile",
    "amount": 2.5,
    "date": "2027-03-31",
-   "note": "£4 on plans with a phone. £1.50 if you joined between 10 April 2024 and 30 July 2025"
+   "note": "\u00a34 on plans with a phone. \u00a31.50 if you joined between 10 April 2024 and 30 July 2025"
   },
   {
    "names": [
@@ -406,7 +406,7 @@
    "kind": "mobile",
    "amount": 2.5,
    "date": "2027-04-01",
-   "note": "£1.50 on Basics plans. Social tariffs aren't affected"
+   "note": "\u00a31.50 on Basics plans. Social tariffs aren't affected"
   },
   {
    "names": [
@@ -416,7 +416,7 @@
    "kind": "mobile",
    "amount": 2.3,
    "date": "2027-04-01",
-   "note": "£1.80, £1.90 or £2.30 depending on your data. £1 to £1.50 if you joined between 8 September 2024 and 8 November 2025"
+   "note": "\u00a31.80, \u00a31.90 or \u00a32.30 depending on your data. \u00a31 to \u00a31.50 if you joined between 8 September 2024 and 8 November 2025"
   }
  ],
  "social": {
@@ -556,7 +556,7 @@
     ],
     "rate": 65,
     "own": true,
-    "tip": "Ask for the cancellations team. Sky adds about £5 a month when a deal ends, so ask them to put you back on a deal price."
+    "tip": "Ask for the cancellations team. Sky adds about \u00a35 a month when a deal ends, so ask them to put you back on a deal price."
    },
    {
     "names": [
@@ -603,7 +603,7 @@
    ],
    "rise": {
     "date": "2026-09-04",
-    "text": "Netflix put its prices up from 4 September 2026: Standard with adverts £5.99 to £7.99, Standard £12.99 to £13.99, Premium £18.99 to £20.99. Existing members get an email a month before their price changes."
+    "text": "Netflix put its prices up from 4 September 2026: Standard with adverts \u00a35.99 to \u00a37.99, Standard \u00a312.99 to \u00a313.99, Premium \u00a318.99 to \u00a320.99. Existing members get an email a month before their price changes."
    }
   },
   {
@@ -630,7 +630,7 @@
    ],
    "rise": {
     "date": "2026-11-18",
-    "text": "Disney+ went up for existing monthly members from 18 November 2026 (Standard £9.99 to £11.99), and for annual members from 2 December 2026."
+    "text": "Disney+ went up for existing monthly members from 18 November 2026 (Standard \u00a39.99 to \u00a311.99), and for annual members from 2 December 2026."
    }
   },
   {
@@ -654,7 +654,7 @@
      "perMonth": 7.92
     }
    ],
-   "tip": "Paying yearly (£95) works out about £13 a year cheaper than monthly. No adverts costs £2.99 a month more."
+   "tip": "Paying yearly (\u00a395) works out about \u00a313 a year cheaper than monthly. No adverts costs \u00a32.99 a month more."
   },
   {
    "service": "Spotify",
@@ -798,7 +798,7 @@
    "card": true,
    "text": [
     "Your insurer can't charge you more to renew than it would charge a new customer for the same cover. This FCA rule has applied since January 2022, so mention it if your renewal price jumps. Other insurers can still be cheaper.",
-    "Quotes are usually cheapest about 26 days before renewal. Which? found a typical £335 then, against £498 when bought on the renewal day (Go.Compare sales, October 2025 to March 2026).",
+    "Quotes are usually cheapest about 26 days before renewal. Which? found a typical \u00a3335 then, against \u00a3498 when bought on the renewal day (Go.Compare sales, October 2025 to March 2026).",
     "Things that change the price: your real yearly mileage, the job title that most accurately describes what you do, a higher voluntary excess, paying for the year in one go instead of monthly, where the car is kept overnight, and adding an experienced driver who really does drive the car. Always answer truthfully, because a wrong answer can mean a claim isn't paid."
    ],
    "links": [
@@ -906,7 +906,7 @@
    "text": [
     "You only need a licence if you watch live TV (on any channel or device) or BBC iPlayer. If you only watch Netflix and other on-demand services, you can cancel it.",
     "Aged 75 or over, and you or your partner get Pension Credit? The licence is free. You can apply from 74.",
-    "Blind? You can get 50% off, so it costs £90."
+    "Blind? You can get 50% off, so it costs \u00a390."
    ],
    "links": [
     {
@@ -954,7 +954,7 @@
    ],
    "card": true,
    "text": [
-    "The most a test centre can charge is £54.85 for a car and £29.65 for a motorbike. Many charge less, sometimes £25 to £30, but a very cheap test can be a way to sell you repairs.",
+    "The most a test centre can charge is \u00a354.85 for a car and \u00a329.65 for a motorbike. Many charge less, sometimes \u00a325 to \u00a330, but a very cheap test can be a way to sell you repairs.",
     "You can get your MOT up to a month (minus a day) before it runs out and keep the same date next year. A retest at the same centre within 10 working days is usually free."
    ],
    "links": [
@@ -1001,7 +1001,7 @@
    "text": [
     "If a domain isn't renewed, your website and email can stop working on the expiry date. A .uk domain can be renewed at the normal price for 30 days after it expires, and until 90 days. At 95 days it's deleted and anyone can register it.",
     "Turn on auto-renew and check the card your registrar has is still valid.",
-    "Renewing a .co.uk usually costs about £7 to £16 a year, and a .com about £18 to £23. Some registrars charge much more. You can move a domain to a cheaper registrar, usually for free or the cost of a year's renewal."
+    "Renewing a .co.uk usually costs about \u00a37 to \u00a316 a year, and a .com about \u00a318 to \u00a323. Some registrars charge much more. You can move a domain to a cheaper registrar, usually for free or the cost of a year's renewal."
    ],
    "links": [
     {
@@ -1094,7 +1094,7 @@
     "intro": 1.2,
     "renew": 6.9,
     "term": 12,
-    "note": "£1.20 for the first 3 months",
+    "note": "\u00a31.20 for the first 3 months",
     "url": "https://www.fasthosts.co.uk/"
    },
    {
@@ -5469,35 +5469,58 @@
   }
  },
  "trades": {
-  "checked": "2026-12-21",
-  "note": "These are advertised prices, not live quotes. Nobody publishes these prices council by council, so the app uses the closest area that has them.",
+  "checked": "2026-12-22",
+  "note": "These are advertised prices and guides, not live quotes. Nobody reliable publishes them council by council, so the app uses the closest area that has them.",
   "jobs": [
    {
     "k": "gas",
     "name": "Gas safety check",
-    "low": 70,
-    "high": 110,
-    "vat": "inc",
+    "covers": "A boiler, or a boiler and hob. Extra gas appliances cost more.",
     "both": [
-     100,
+     85,
      165
     ],
-    "covers": "A boiler, or a boiler and hob. Each extra gas appliance usually adds £10 to £45.",
-    "source": [
-     "Less survey of UK firms' prices, November 2026",
-     "https://less.co.uk/home-improvements/boilers/gas-safety-certificate-cost"
-    ],
-    "local": [
+    "refs": [
      {
+      "src": [
+       "Less, Nov 2026",
+       "https://less.co.uk/home-improvements/boilers/gas-safety-certificate-cost"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 90,
+      "high": 120,
+      "where": "in London",
       "regions": [
        "London"
       ],
-      "name": "London",
-      "low": 90,
-      "high": 120,
       "firms": 9
      },
      {
+      "src": [
+       "MyJobQuote, Dec 2026",
+       "https://www.myjobquote.co.uk/costs/gas-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 80,
+      "high": 110,
+      "where": "in London and the South East",
+      "regions": [
+       "London",
+       "South East"
+      ]
+     },
+     {
+      "src": [
+       "Less, Nov 2026",
+       "https://less.co.uk/home-improvements/boilers/gas-safety-certificate-cost"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 70,
+      "high": 100,
+      "where": "outside London",
       "regions": [
        "South East",
        "South West",
@@ -5507,250 +5530,752 @@
        "North West",
        "North East",
        "Yorkshire and The Humber"
+      ]
+     },
+     {
+      "src": [
+       "Less, Nov 2026",
+       "https://less.co.uk/home-improvements/boilers/gas-safety-certificate-cost"
       ],
-      "name": "outside London",
+      "how": "prices firms advertise",
+      "vat": "inc",
       "low": 70,
-      "high": 100
+      "high": 110,
+      "firms": 61
+     },
+     {
+      "src": [
+       "MyJobQuote, Dec 2026",
+       "https://www.myjobquote.co.uk/costs/gas-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 60,
+      "high": 90
+     },
+     {
+      "src": [
+       "Checkatrade, Oct 2026",
+       "https://www.checkatrade.com/blog/cost-guides/gas-safety-certificate-cost"
+      ],
+      "how": "its estimators\u2019 figures",
+      "vat": "plus",
+      "low": 60,
+      "high": 90
      }
     ]
    },
    {
     "k": "eicr",
     "name": "Electrical report (EICR)",
-    "low": 100,
-    "high": 250,
-    "vat": "plus",
     "covers": "The inspection and report. Any repairs it asks for cost extra.",
-    "source": [
-     "Checkatrade, October 2026",
-     "https://www.checkatrade.com/blog/cost-guides/electrical-safety-check-cost/"
-    ],
-    "sizes": [
-     {
-      "beds": 1,
-      "label": "1 bedroom",
-      "low": 109,
-      "high": 180
-     },
-     {
-      "beds": 2,
-      "label": "2 bedrooms",
-      "low": 119,
-      "high": 203
-     },
-     {
-      "beds": 3,
-      "label": "3 bedrooms",
-      "low": 140,
-      "high": 228
-     },
-     {
-      "beds": 4,
-      "label": "4 bedrooms",
-      "low": 145,
-      "high": 283
-     },
-     {
-      "beds": 99,
-      "label": "5 or more bedrooms",
-      "low": 160,
-      "high": 300
-     }
-    ],
-    "sizeSource": [
-     "Less survey of UK firms' prices, October 2026",
-     "https://less.co.uk/blog/research/eicr-prices-2026"
-    ],
-    "sizeVat": "inc",
-    "localBeds": 3,
     "localUk": 200,
-    "localSource": [
-     "Less survey of UK firms' prices, October 2026",
-     "https://less.co.uk/blog/research/eicr-prices-2026"
-    ],
-    "localVat": "inc",
-    "local": [
+    "refs": [
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 178,
+      "high": 258,
+      "where": "in the South East",
       "regions": [
        "South East"
       ],
-      "name": "South East",
-      "low": 178,
-      "high": 258,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 5,
       "mid": 228
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 185,
+      "high": 300,
+      "where": "in the South West",
       "regions": [
        "South West"
       ],
-      "name": "South West",
-      "low": 185,
-      "high": 300,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 9,
       "mid": 220
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 167,
+      "high": 256,
+      "where": "in London",
       "regions": [
        "London"
       ],
-      "name": "London",
-      "low": 167,
-      "high": 256,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 8,
       "mid": 218
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 156,
+      "high": 229,
+      "where": "in the East of England",
       "regions": [
        "East of England"
       ],
-      "name": "East of England",
-      "low": 156,
-      "high": 229,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 3,
       "mid": 216
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 145,
+      "high": 335,
+      "where": "in the Midlands",
       "regions": [
        "East Midlands",
        "West Midlands"
       ],
-      "name": "Midlands",
-      "low": 145,
-      "high": 335,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 9,
       "mid": 180
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 174,
+      "high": 247,
+      "where": "in Yorkshire",
       "regions": [
        "Yorkshire and The Humber"
       ],
-      "name": "Yorkshire",
-      "low": 174,
-      "high": 247,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 6,
       "mid": 180
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 139,
+      "high": 199,
+      "where": "in the North West",
       "regions": [
        "North West"
       ],
-      "name": "North West",
-      "low": 139,
-      "high": 199,
+      "beds": [
+       3,
+       3
+      ],
       "firms": 10,
       "mid": 170
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 200,
+      "high": 400,
+      "where": "in London",
+      "regions": [
+       "London"
+      ],
+      "loose": true
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 109,
+      "high": 180,
+      "beds": [
+       1,
+       1
+      ],
+      "firms": 42
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 119,
+      "high": 203,
+      "beds": [
+       2,
+       2
+      ],
+      "firms": 40
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 140,
+      "high": 228,
+      "beds": [
+       3,
+       3
+      ],
+      "firms": 82
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 145,
+      "high": 283,
+      "beds": [
+       4,
+       4
+      ],
+      "firms": 36
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/eicr-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 160,
+      "high": 300,
+      "beds": [
+       5,
+       99
+      ],
+      "firms": 22
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 100,
+      "high": 180,
+      "beds": [
+       1,
+       1
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 120,
+      "high": 250,
+      "beds": [
+       2,
+       2
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 150,
+      "high": 250,
+      "beds": [
+       3,
+       3
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 250,
+      "high": 350,
+      "beds": [
+       4,
+       5
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 350,
+      "high": 450,
+      "beds": [
+       6,
+       99
+      ]
+     },
+     {
+      "src": [
+       "Whito, Dec 2026",
+       "https://whito.co.uk/electricians/eicr-cost-uk/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 110,
+      "high": 225,
+      "beds": [
+       1,
+       1
+      ],
+      "firms": 8
+     },
+     {
+      "src": [
+       "Whito, Dec 2026",
+       "https://whito.co.uk/electricians/eicr-cost-uk/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 140,
+      "high": 280,
+      "beds": [
+       3,
+       3
+      ],
+      "firms": 9
+     },
+     {
+      "src": [
+       "Which?, Nov 2025",
+       "https://www.which.co.uk/reviews/finding-a-tradesperson/article/how-much-do-electricians-cost-aMprj7d7XlSC"
+      ],
+      "how": "a survey of its Trusted Traders",
+      "vat": "plus",
+      "low": 100,
+      "high": 330,
+      "beds": [
+       3,
+       3
+      ],
+      "firms": 19
+     },
+     {
+      "src": [
+       "Checkatrade, Oct 2026",
+       "https://www.checkatrade.com/blog/cost-guides/electrical-safety-check-cost/"
+      ],
+      "how": "its estimators\u2019 figures",
+      "vat": "plus",
+      "low": 100,
+      "high": 250
+     },
+     {
+      "src": [
+       "MyJobQuote, Oct 2026",
+       "https://www.myjobquote.co.uk/costs/electrical-safety-certificate"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 100,
+      "high": 350
      }
     ]
    },
    {
     "k": "epc",
     "name": "Energy certificate (EPC)",
-    "low": 65,
-    "high": 120,
-    "vat": "",
-    "covers": "Flats and smaller homes are usually at the lower end, and London and larger cities often cost more.",
-    "source": [
-     "Checkatrade, May 2026",
-     "https://www.checkatrade.com/blog/cost-guides/epc-cost/"
+    "covers": "Flats and smaller homes are usually at the lower end.",
+    "refs": [
+     {
+      "src": [
+       "HomeOwners Alliance, Oct 2026",
+       "https://hoa.org.uk/advice/guides-for-homeowners/i-am-selling/how-much-does-an-epc-cost/"
+      ],
+      "how": "quotes for nine example homes",
+      "vat": "",
+      "low": 44,
+      "high": 104
+     },
+     {
+      "src": [
+       "Less, Nov 2026",
+       "https://less.co.uk/home-improvements/epc/cost"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 60,
+      "high": 100
+     },
+     {
+      "src": [
+       "Checkatrade, May 2026",
+       "https://www.checkatrade.com/blog/cost-guides/epc-cost/"
+      ],
+      "how": "its estimators\u2019 figures",
+      "vat": "",
+      "low": 65,
+      "high": 120
+     }
     ]
    },
    {
     "k": "boiler",
     "name": "Boiler service",
-    "low": 80,
-    "high": 110,
-    "vat": "inc",
+    "covers": "A standard gas boiler service.",
     "both": [
-     100,
+     85,
      165
     ],
-    "covers": "A standard gas boiler service.",
-    "source": [
-     "Less survey of UK firms' prices, October 2026",
-     "https://less.co.uk/blog/research/boiler-service-prices-2026"
-    ],
-    "local": [
+    "refs": [
      {
-      "regions": [
-       "South East"
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
       ],
-      "name": "South East",
+      "how": "prices firms advertise",
+      "vat": "inc",
       "low": 90,
-      "high": 116,
-      "firms": 14,
-      "mid": 105
-     },
-     {
+      "high": 120,
+      "where": "in London",
       "regions": [
        "London"
       ],
-      "name": "London",
-      "low": 90,
-      "high": 120,
       "firms": 12,
       "mid": 102
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 90,
+      "high": 116,
+      "where": "in the South East",
+      "regions": [
+       "South East"
+      ],
+      "firms": 14,
+      "mid": 105
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 90,
+      "high": 114,
+      "where": "in the East of England",
       "regions": [
        "East of England"
       ],
-      "name": "East of England",
-      "low": 90,
-      "high": 114,
       "firms": 13,
       "mid": 100
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 70,
+      "high": 106,
+      "where": "in the North West",
       "regions": [
        "North West"
       ],
-      "name": "North West",
-      "low": 70,
-      "high": 106,
       "firms": 9,
       "mid": 95
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 70,
+      "high": 107,
+      "where": "in the Midlands",
       "regions": [
        "East Midlands",
        "West Midlands"
       ],
-      "name": "Midlands",
-      "low": 70,
-      "high": 107,
       "firms": 12,
       "mid": 90
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 72,
+      "high": 99,
+      "where": "in the South West",
       "regions": [
        "South West"
       ],
-      "name": "South West",
-      "low": 72,
-      "high": 99,
       "firms": 12,
       "mid": 90
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 80,
+      "high": 105,
+      "where": "in Yorkshire",
       "regions": [
        "Yorkshire and The Humber"
       ],
-      "name": "Yorkshire",
-      "low": 80,
-      "high": 105,
       "firms": 17,
       "mid": 90
      },
      {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 73,
+      "high": 97,
+      "where": "in the North East",
       "regions": [
        "North East"
       ],
-      "name": "North East",
-      "low": 73,
-      "high": 97,
       "firms": 4,
       "mid": 84.5
+     },
+     {
+      "src": [
+       "MyJobQuote, Nov 2026",
+       "https://www.myjobquote.co.uk/costs/cost-to-get-your-boiler-serviced"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 100,
+      "high": 120,
+      "where": "in London and the South East",
+      "regions": [
+       "London",
+       "South East"
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Nov 2026",
+       "https://www.myjobquote.co.uk/costs/cost-to-get-your-boiler-serviced"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 85,
+      "high": 110,
+      "where": "in the Midlands",
+      "regions": [
+       "East Midlands",
+       "West Midlands"
+      ]
+     },
+     {
+      "src": [
+       "MyJobQuote, Nov 2026",
+       "https://www.myjobquote.co.uk/costs/cost-to-get-your-boiler-serviced"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 80,
+      "high": 105,
+      "where": "in the North of England",
+      "regions": [
+       "North West",
+       "North East",
+       "Yorkshire and The Humber"
+      ]
+     },
+     {
+      "src": [
+       "Whito, Oct 2026",
+       "https://whito.co.uk/research/boiler-service-dental-checkup-prices/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 59,
+      "high": 126,
+      "where": "in Birmingham",
+      "regions": [
+       "East Midlands",
+       "West Midlands"
+      ],
+      "firms": 8
+     },
+     {
+      "src": [
+       "Whito, Oct 2026",
+       "https://whito.co.uk/research/boiler-service-dental-checkup-prices/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 90,
+      "high": 120,
+      "where": "in Bristol",
+      "regions": [
+       "South West"
+      ],
+      "firms": 5
+     },
+     {
+      "src": [
+       "Whito, Oct 2026",
+       "https://whito.co.uk/research/boiler-service-dental-checkup-prices/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 65,
+      "high": 89,
+      "where": "in Leeds",
+      "regions": [
+       "Yorkshire and The Humber"
+      ],
+      "firms": 9
+     },
+     {
+      "src": [
+       "Whito, Oct 2026",
+       "https://whito.co.uk/research/boiler-service-dental-checkup-prices/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 60,
+      "high": 105,
+      "where": "in Manchester",
+      "regions": [
+       "North West"
+      ],
+      "firms": 11
+     },
+     {
+      "src": [
+       "Whito, Oct 2026",
+       "https://whito.co.uk/research/boiler-service-dental-checkup-prices/"
+      ],
+      "how": "prices firms advertise",
+      "vat": "",
+      "low": 70,
+      "high": 96,
+      "where": "in Norwich",
+      "regions": [
+       "East of England"
+      ],
+      "firms": 5
+     },
+     {
+      "src": [
+       "Less, Oct 2026",
+       "https://less.co.uk/blog/research/boiler-service-prices-2026"
+      ],
+      "how": "prices firms advertise",
+      "vat": "inc",
+      "low": 80,
+      "high": 110,
+      "firms": 120
+     },
+     {
+      "src": [
+       "MyJobQuote, Nov 2026",
+       "https://www.myjobquote.co.uk/costs/cost-to-get-your-boiler-serviced"
+      ],
+      "how": "quotes given on its site",
+      "vat": "",
+      "low": 85,
+      "high": 120
+     },
+     {
+      "src": [
+       "Checkatrade, Mar 2026",
+       "https://www.checkatrade.com/blog/cost-guides/boiler-service-cost/"
+      ],
+      "how": "its estimators\u2019 figures",
+      "vat": "inc",
+      "low": 80,
+      "high": 120
+     },
+     {
+      "src": [
+       "Which?, Oct 2026",
+       "https://www.which.co.uk/reviews/boilers/article/boiler-maintenance/getting-the-best-boiler-service-a9h945b2brSV"
+      ],
+      "how": "its own guide",
+      "vat": "",
+      "low": 70,
+      "high": 110
      }
     ]
    }
