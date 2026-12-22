@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": 1,
+  "rev": 2,
   "checked": "2026-12-22",
   "changes": [
     {
@@ -117,6 +117,19 @@
       "who": "Private landlords in England.",
       "sources": [
         { "t": "GOV.UK: policy statement", "url": "https://www.gov.uk/government/consultations/consultation-on-a-reformed-decent-homes-standard-for-social-and-privately-rented-homes/outcome/the-new-decent-homes-standard-policy-statement" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bristol-article4-2027", "rev": 1, "status": "law", "scope": "property",
+      "title": "Bristol: more areas need planning permission for small HMOs",
+      "what": "You'll need planning permission to change a family home into a small HMO (3 to 6 people) in parts of Brislington, Frome Vale, Purdown, Southmead and Horfield, St George and Westbury Park. Several other parts of the city already have this rule.",
+      "when": "From 1 January 2027.",
+      "who": "Anyone planning to turn a home in those parts of Bristol into a small HMO. The council has a map of the areas.",
+      "from": "2027-01-01",
+      "areas": ["Bristol, City of"], "part": true,
+      "sources": [
+        { "t": "Bristol City Council: Article 4 directions", "url": "https://www.bristol.gov.uk/residents/planning-and-building-regulations/planning-applications/check-if-you-need-planning-permission/restrictions-on-permitted-development-article-4-directions" }
       ],
       "checked": "2026-12-22"
     }

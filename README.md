@@ -26,3 +26,10 @@ Every entry links to an official source (GOV.UK, legislation.gov.uk, HSE or Parl
 proposed or planned. It's general information, not legal advice. Entries are approved by the owner before they're added.
 The app matches them to a landlord's properties on the phone, so nothing about anyone is sent. The highest `rev` wins:
 raise it for every edit.
+
+## Local council rules
+
+`local-rules.json` lists local rules for landlords by council in England: selective licensing, additional licensing and
+Article 4 directions for small HMOs. Each one links to the council's page and has the date it was checked. `check` means
+we couldn't confirm it. It's general information, not legal advice, and the council has the final say. The highest `rev`
+wins: raise it for every edit, and raise a council's own `rev` when its rules change so the app asks the landlord again.
