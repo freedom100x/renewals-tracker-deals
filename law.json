@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "rev": 1,
+  "checked": "2026-12-22",
+  "changes": [
+    {
+      "id": "rental-register", "rev": 1, "status": "law", "scope": "property",
+      "title": "Register yourself and each property you let",
+      "what": "Private landlords in England must register themselves and each property they let on GOV.UK. You'll need a GOV.UK One Login, plus the gas safety record (if there's gas), the electrical report, the energy certificate and the tenancy details. If something is missing you can register now and add it within 28 days. It costs £65 a property a year, with less to pay if you register before 15 November 2027, and it renews every year.",
+      "when": "It opens region by region from 15 December 2026. You get 3 months from the day your region opens.",
+      "who": "Landlords of homes let on an assured or regulated tenancy. The region is where the property is, not where you live. Empty homes don't need registering yet. Some supported housing is exempt.",
+      "from": "2026-12-15",
+      "applies": { "let": true },
+      "regions": {
+        "West Midlands": ["2026-12-15", "2027-03-14"],
+        "East of England": ["2027-01-15", "2027-04-14"],
+        "East Midlands": ["2027-02-15", "2027-05-14"],
+        "South East": ["2027-03-15", "2027-06-14"],
+        "Yorkshire and The Humber": ["2027-04-15", "2027-07-14"],
+        "North West": ["2027-05-15", "2027-08-14"],
+        "North East": ["2027-06-15", "2027-09-14"],
+        "London": ["2027-07-15", "2027-10-14"],
+        "South West": ["2027-08-15", "2027-11-14"]
+      },
+      "action": { "text": "Register this property on GOV.UK once your region opens. Have your gas, electrical and energy certificates ready.", "item": "Register your rental property", "pack": "prs" },
+      "sources": [
+        { "t": "GOV.UK: register your rental property", "url": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "electrical-2026", "rev": 1, "status": "law", "scope": "property",
+      "title": "Electrical reports: clearer rules when you re-let",
+      "what": "You don't need a new electrical inspection for each new tenancy if you have a report from the last 5 years and the next inspection date on it hasn't passed. For inspections finished on or after 30 November 2026, a note that something needs further investigation no longer makes you act by law, though GOV.UK still advises it. For earlier inspections, the old duty to investigate still applies. Repairs marked dangerous or potentially dangerous (C1 or C2) must still be done.",
+      "when": "In force since 30 November 2026.",
+      "who": "Private landlords in England. You still need an inspection at least every 5 years.",
+      "from": "2026-11-30",
+      "applies": {},
+      "action": { "text": "Find the next inspection date on your electrical report. If it has passed, book a new inspection. If the inspection was before 30 November 2026 and the report asks for further investigation, get that done.", "item": "Check the next inspection date on the electrical report", "within": 14 },
+      "sources": [
+        { "t": "GOV.UK: electrical safety guidance", "url": "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance" },
+        { "t": "Legislation: SI 2026/1196", "url": "https://www.legislation.gov.uk/uksi/2026/1196/made" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "info-sheet-2026", "rev": 1, "status": "law", "scope": "property",
+      "title": "Tenancies from before 1 May 2026: give the information sheet",
+      "what": "The tenancy rules changed on 1 May 2026. If you already had a tenant with a written agreement, you had to give them the Renters' Rights Act Information Sheet. If the agreement was only spoken, you had to give them a written summary of the main terms. Since then, section 21 evictions have ended, and rent can go up once a year at most, using Form 4A with at least 2 months' notice.",
+      "when": "In force since 1 May 2026. The deadline for the sheet was 31 May 2026.",
+      "who": "Landlords whose tenant moved in before 1 May 2026. If yours moved in later, tap Done or not for me.",
+      "from": "2026-05-01",
+      "applies": { "let": true },
+      "action": { "text": "If your tenant moved in before 1 May 2026 and never got the sheet (or the written summary), give it to them now and keep a note of the date.", "item": "Give the tenant the Renters' Rights Act information sheet", "by": "2026-05-31", "within": 7 },
+      "sources": [
+        { "t": "GOV.UK: overview for landlords", "url": "https://www.gov.uk/guidance/renters-rights-act-an-overview-for-landlords" },
+        { "t": "GOV.UK: the information sheet", "url": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "mtd-2027", "rev": 1, "status": "law", "scope": "landlord",
+      "title": "Making Tax Digital starts for more landlords",
+      "what": "You'll need to use Making Tax Digital for Income Tax if your qualifying income was over £30,000 in the 2025 to 2026 tax year. That's your rent and any self-employed income added together, before costs. If you own a property with someone else, only your share counts. It already applies if you were over £50,000 in 2024 to 2025, and the limit drops to £20,000 from 6 April 2028.",
+      "when": "From 6 April 2027.",
+      "who": "Landlords and sole traders registered for Self Assessment. Some people are exempt.",
+      "from": "2027-04-06",
+      "action": { "text": "Add up the rent and self-employed income on your 2025 to 2026 tax return, before costs. If it's over £30,000, sign up before 6 April 2027.", "item": "Check if Making Tax Digital applies to you", "by": "2027-04-05" },
+      "sources": [
+        { "t": "GOV.UK: find out if and when you need it", "url": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax" },
+        { "t": "GOV.UK: work out your qualifying income", "url": "https://www.gov.uk/guidance/work-out-your-qualifying-income-for-making-tax-digital-for-income-tax" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "awaab-consultation", "rev": 1, "status": "consultation", "scope": "landlord",
+      "title": "Awaab's Law for private rentals: have your say",
+      "what": "The government is asking for views on bringing Awaab's Law to private rented homes. It sets deadlines for landlords to deal with hazards such as damp and mould. It isn't law for private rentals yet, and no start date has been set.",
+      "when": "The consultation closes at 11.59pm on 31 December 2026.",
+      "who": "Anyone can reply. It's optional.",
+      "ends": "2026-12-31",
+      "action": { "text": "If you'd like to comment, reply on GOV.UK before it closes.", "item": "Reply to the Awaab's Law consultation", "by": "2026-12-31", "byNote": "(optional)" },
+      "sources": [
+        { "t": "GOV.UK: the consultation", "url": "https://www.gov.uk/government/consultations/extending-awaabs-law-to-private-rented-tenancies-and-to-licences/extending-awaabs-law-to-private-rented-tenancies-and-to-licences" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "epc-c-2030", "rev": 1, "status": "planned", "scope": "property",
+      "title": "Energy rating C for rented homes by 2030",
+      "what": "The government plans to require private rented homes to reach energy rating C, with spending capped at £10,000 a property and some exemptions. Under the plan, a home rated C or above on an energy certificate from before 1 October 2029 counts until that certificate runs out. Parliament still has to approve it.",
+      "when": "Planned for 1 October 2030.",
+      "who": "Homes rated D, E, F or G in England and Wales.",
+      "applies": { "epc": ["D", "E", "F", "G"] },
+      "action": { "text": "Look at the recommendations on your energy certificate, so you know what reaching C could involve.", "item": "Plan how to reach energy rating C", "by": "2029-09-30", "byNote": "to get rated C under the current system" },
+      "sources": [
+        { "t": "GOV.UK: government response", "url": "https://www.gov.uk/government/consultations/improving-the-energy-performance-of-privately-rented-homes-2025-update/outcome/improving-the-energy-performance-of-privately-rented-homes-government-response-html" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "landlord-ombudsman", "rev": 1, "status": "planned", "scope": "landlord",
+      "title": "Joining the new landlord ombudsman",
+      "what": "A new ombudsman will handle complaints from private tenants. Joining will be compulsory for landlords, and there will be a charge. The amount hasn't been announced.",
+      "when": "The government expects joining to become compulsory in 2028. No date is set.",
+      "who": "Private landlords in England.",
+      "sources": [
+        { "t": "GOV.UK: Renters' Rights Act roadmap", "url": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector" }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "decent-homes-2035", "rev": 1, "status": "planned", "scope": "landlord",
+      "title": "Decent Homes Standard for private rentals",
+      "what": "Private rented homes will have to meet a new Decent Homes Standard, as social housing does. The detailed rules for private landlords still have to be made.",
+      "when": "Planned from 2035.",
+      "who": "Private landlords in England.",
+      "sources": [
+        { "t": "GOV.UK: policy statement", "url": "https://www.gov.uk/government/consultations/consultation-on-a-reformed-decent-homes-standard-for-social-and-privately-rented-homes/outcome/the-new-decent-homes-standard-policy-statement" }
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

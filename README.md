@@ -15,3 +15,11 @@ for the landlord rent review guide).
 
 The app checks the file's format strictly and ignores anything that doesn't fit, so a bad edit can't break it.
 Keep `version` at 1 and update `checked` (YYYY-MM-DD) whenever the figures change.
+
+## Landlord law changes
+
+`law.json` is a separate small file of landlord law changes in England, used by the app's "Law changes for you" list.
+Every entry links to an official source (GOV.UK, legislation.gov.uk, HSE or Parliament) and says whether it's law,
+proposed or planned. It's general information, not legal advice. Entries are approved by the owner before they're added.
+The app matches them to a landlord's properties on the phone, so nothing about anyone is sent. The highest `rev` wins:
+raise it for every edit.
