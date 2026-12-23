@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "rev": 2,
-  "checked": "2026-12-22",
+  "rev": 3,
+  "checked": "2026-12-23",
   "changes": [
     {
       "id": "rental-register", "rev": 1, "status": "law", "scope": "property",
       "title": "Register yourself and each property you let",
       "what": "Private landlords in England must register themselves and each property they let on GOV.UK. You'll need a GOV.UK One Login, plus the gas safety record (if there's gas), the electrical report, the energy certificate and the tenancy details. If something is missing you can register now and add it within 28 days. It costs £65 a property a year, with less to pay if you register before 15 November 2027, and it renews every year.",
-      "when": "It opens region by region from 15 December 2026. You get 3 months from the day your region opens.",
+      "when": "It opens region by region from 15 December 2026. Your deadline is 3 months after your region opens, but you can register before it opens.",
       "who": "Landlords of homes let on an assured or regulated tenancy. The region is where the property is, not where you live. Empty homes don't need registering yet. Some supported housing is exempt.",
       "from": "2026-12-15",
       "applies": { "let": true },
@@ -22,11 +22,11 @@
         "London": ["2027-07-15", "2027-10-14"],
         "South West": ["2027-08-15", "2027-11-14"]
       },
-      "action": { "text": "Register this property on GOV.UK once your region opens. Have your gas, electrical and energy certificates ready.", "item": "Register your rental property", "pack": "prs" },
+      "action": { "text": "Register this property on GOV.UK by your region's deadline. You don't have to wait for your region to open. Have your gas, electrical and energy certificates ready.", "item": "Register your rental property", "pack": "prs" },
       "sources": [
         { "t": "GOV.UK: register your rental property", "url": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "electrical-2026", "rev": 1, "status": "law", "scope": "property",
@@ -41,22 +41,22 @@
         { "t": "GOV.UK: electrical safety guidance", "url": "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance" },
         { "t": "Legislation: SI 2026/1196", "url": "https://www.legislation.gov.uk/uksi/2026/1196/made" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "info-sheet-2026", "rev": 1, "status": "law", "scope": "property",
       "title": "Tenancies from before 1 May 2026: give the information sheet",
       "what": "The tenancy rules changed on 1 May 2026. If you already had a tenant with a written agreement, you had to give them the Renters' Rights Act Information Sheet. If the agreement was only spoken, you had to give them a written summary of the main terms. Since then, section 21 evictions have ended, and rent can go up once a year at most, using Form 4A with at least 2 months' notice.",
       "when": "In force since 1 May 2026. The deadline for the sheet was 31 May 2026.",
-      "who": "Landlords whose tenant moved in before 1 May 2026. If yours moved in later, tap Done or not for me.",
+      "who": "Landlords whose tenant moved in before 1 May 2026. If yours moved in later, tap Done or not for me. If you gave a valid section 8 or section 21 notice before 1 May 2026, you get one month from when the notice stops being valid or the court case ends.",
       "from": "2026-05-01",
       "applies": { "let": true },
-      "action": { "text": "If your tenant moved in before 1 May 2026 and never got the sheet (or the written summary), give it to them now and keep a note of the date.", "item": "Give the tenant the Renters' Rights Act information sheet", "by": "2026-05-31", "within": 7 },
+      "action": { "text": "If your tenant moved in before 1 May 2026 and never got the sheet (or the written summary), give it to them now and keep a note of the date. Hand over the sheet on paper or attach the PDF. A link to it doesn't count.", "item": "Give the tenant the Renters' Rights Act information sheet", "by": "2026-05-31", "within": 7 },
       "sources": [
         { "t": "GOV.UK: overview for landlords", "url": "https://www.gov.uk/guidance/renters-rights-act-an-overview-for-landlords" },
         { "t": "GOV.UK: the information sheet", "url": "https://www.gov.uk/government/publications/the-renters-rights-act-information-sheet-2026" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "mtd-2027", "rev": 1, "status": "law", "scope": "landlord",
@@ -70,7 +70,7 @@
         { "t": "GOV.UK: find out if and when you need it", "url": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax" },
         { "t": "GOV.UK: work out your qualifying income", "url": "https://www.gov.uk/guidance/work-out-your-qualifying-income-for-making-tax-digital-for-income-tax" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "awaab-consultation", "rev": 1, "status": "consultation", "scope": "landlord",
@@ -83,7 +83,7 @@
       "sources": [
         { "t": "GOV.UK: the consultation", "url": "https://www.gov.uk/government/consultations/extending-awaabs-law-to-private-rented-tenancies-and-to-licences/extending-awaabs-law-to-private-rented-tenancies-and-to-licences" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "epc-c-2030", "rev": 1, "status": "planned", "scope": "property",
@@ -96,7 +96,7 @@
       "sources": [
         { "t": "GOV.UK: government response", "url": "https://www.gov.uk/government/consultations/improving-the-energy-performance-of-privately-rented-homes-2025-update/outcome/improving-the-energy-performance-of-privately-rented-homes-government-response-html" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "landlord-ombudsman", "rev": 1, "status": "planned", "scope": "landlord",
@@ -107,7 +107,7 @@
       "sources": [
         { "t": "GOV.UK: Renters' Rights Act roadmap", "url": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "decent-homes-2035", "rev": 1, "status": "planned", "scope": "landlord",
@@ -118,7 +118,7 @@
       "sources": [
         { "t": "GOV.UK: policy statement", "url": "https://www.gov.uk/government/consultations/consultation-on-a-reformed-decent-homes-standard-for-social-and-privately-rented-homes/outcome/the-new-decent-homes-standard-policy-statement" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "bristol-article4-2027", "rev": 1, "status": "law", "scope": "property",
@@ -131,7 +131,48 @@
       "sources": [
         { "t": "Bristol City Council: Article 4 directions", "url": "https://www.bristol.gov.uk/residents/planning-and-building-regulations/planning-applications/check-if-you-need-planning-permission/restrictions-on-permitted-development-article-4-directions" }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "liverpool-licence-2027", "rev": 1, "status": "law", "scope": "property",
+      "title": "Liverpool: licences for ordinary lets go city-wide",
+      "what": "New selective licensing covers all 64 wards of the city, including areas the current scheme leaves out. Unless your home is exempt, you'll need a council licence to let it. If you already have a selective licence, it stays valid until its own end date, and you apply again when it runs out.",
+      "when": "From 1 April 2027 to 31 March 2032. The current scheme ends on 31 March 2027.",
+      "who": "Landlords of homes let in Liverpool. Homes with an HMO licence are exempt, and there are some other exemptions.",
+      "from": "2027-04-01",
+      "applies": { "let": true },
+      "areas": ["Liverpool"],
+      "action": { "text": "If this home doesn't have a licence that's still valid on 1 April 2027, apply on the council's website. Applications open around 1 March 2027.", "item": "Apply for a Liverpool selective licence", "by": "2027-03-31", "byNote": "(the scheme starts the next day)" },
+      "sources": [
+        { "t": "Liverpool City Council: the 2027 to 2032 scheme", "url": "https://liverpool.gov.uk/business/licences-and-permits/landlord-licensing/selective-licensing-scheme/selective-licensing-scheme-2027-2032/" },
+        { "t": "Liverpool City Council: exemptions", "url": "https://liverpool.gov.uk/business/licences-and-permits/landlord-licensing/selective-licensing-scheme/fees-discounts-and-exemptions/" }
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "property-tax-2027", "rev": 1, "status": "law", "scope": "landlord",
+      "title": "Higher income tax on rent from April 2027",
+      "what": "Profit from rent will have its own, higher income tax rates. The law already sets them at 22%, 42% and 47% (basic, higher and additional rate). The October 2026 Budget said they'll be 24%, 44% and 49% instead. That increase is in the Finance Bill, which wasn't law yet when we last checked.",
+      "when": "From 6 April 2027, for the 2027 to 2028 tax year.",
+      "who": "Landlords who pay income tax in England, Wales or Northern Ireland. Wales can choose its own rates. Rent from before 6 April 2027 is taxed at the normal rates.",
+      "from": "2027-04-06",
+      "sources": [
+        { "t": "GOV.UK: tax rates for property and savings income", "url": "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-and-savings-income/income-tax-changes-to-tax-rates-for-property-and-savings-income" },
+        { "t": "Legislation: Finance Act 2026, section 7", "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/7/enacted" }
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "epc-rooms-2027", "rev": 1, "status": "planned", "scope": "property",
+      "title": "Energy certificates for homes let by the room",
+      "what": "The government plans to require an energy certificate when a room in a home is advertised or let, including to a lodger. The certificate covers the whole building, not the room. There will be no fixed grace period. A certificate you already have stays valid until it runs out, and one that runs out during a private tenancy won't have to be replaced just for that, though this is being kept under review. The rules still have to go through Parliament.",
+      "when": "Planned for the second half of 2027. No exact date is set.",
+      "who": "People who let by the room in England and Wales. Hotels, some student housing and a few others will be left out.",
+      "applies": { "hmo": true },
+      "sources": [
+        { "t": "GOV.UK: government response, 16 December 2026", "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime/outcome/reforms-to-the-energy-performance-of-buildings-regime-full-government-response" }
+      ],
+      "checked": "2026-12-23"
     }
   ]
 }
